@@ -1,0 +1,30 @@
+Conclusiones – Ejercicio #2 OpenCart
+
+Durante el desarrollo de este ejercicio se implementó una automatización
+End-To-End (E2E) del flujo de compra como invitado en la aplicación OpenCart,
+cubriendo un escenario crítico desde la perspectiva del negocio.
+
+La automatización permitió validar de forma confiable las siguientes
+funcionalidades clave:
+- Selección y agregado de múltiples productos al carrito.
+- Visualización del carrito de compras.
+- Ejecución del proceso de checkout sin autenticación previa.
+- Confirmación exitosa del pedido mediante el mensaje final del sistema.
+
+Se utilizó Serenity BDD con el patrón Screenplay, lo cual permitió:
+- Separar claramente responsabilidades (Tasks, UI, Questions).
+- Mejorar la legibilidad y mantenibilidad del código.
+- Facilitar la escalabilidad para futuros escenarios de prueba.
+
+Durante la ejecución se identificaron advertencias relacionadas con la
+compatibilidad entre la versión del navegador Chrome y el CDP de Selenium;
+sin embargo, estas no afectaron la ejecución ni los resultados de la prueba.
+
+El flujo automatizado es completamente reproducible y ejecutable mediante
+Maven, lo cual facilita su integración en pipelines de CI/CD y procesos
+de regresión automatizada.
+
+Este ejercicio demuestra la capacidad de analizar un flujo funcional,
+diseñar casos de prueba automatizados y ejecutarlos de forma estable,
+siguiendo buenas prácticas de automatización y asegurando la calidad
+del producto.

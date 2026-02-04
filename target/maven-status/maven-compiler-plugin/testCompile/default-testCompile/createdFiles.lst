@@ -1,0 +1,11 @@
+com\sofka\qa\questions\OrderPlacedMessage.class
+com\sofka\qa\tasks\ViewCart.class
+com\sofka\qa\tasks\OpenHomePage.class
+com\sofka\qa\ui\CartPage.class
+com\sofka\qa\ui\OpenCartHomePage.class
+com\sofka\qa\tasks\AddTwoProductsToCart.class
+com\sofka\qa\ui\CheckoutPage.class
+com\sofka\qa\stepdefinitions\CheckoutGuestStepDefinitions.class
+com\sofka\qa\tasks\CompleteGuestCheckout.class
+com\sofka\qa\ui\SuccessPage.class
+com\sofka\qa\runners\CucumberTest.class
